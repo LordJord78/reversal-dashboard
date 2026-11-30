@@ -1807,5 +1807,28 @@
       "TQQQ": "short",
       "QQQM": null
     }
+  },
+  {
+    "session": "2026-11-30",
+    "z": {
+      "QQQ": 0.264,
+      "XLK": 0.138,
+      "DIA": -0.43,
+      "SPY": 0.156,
+      "TLT": 0.299,
+      "GLD": 0.335,
+      "TQQQ": 0.211,
+      "QQQM": 0.221
+    },
+    "action": {
+      "QQQ": "none",
+      "XLK": "none",
+      "DIA": "none",
+      "SPY": "none",
+      "TLT": "none",
+      "GLD": "none",
+      "TQQQ": "none",
+      "QQQM": "none"
+    }
   }
 ]
