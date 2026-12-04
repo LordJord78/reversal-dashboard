@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:19:01Z",
+  "generated_at": "2026-12-04T18:45:43Z",
   "tickers": [
     {
       "ticker": "QQQ",
@@ -13,7 +13,7 @@
       "ticker": "XLK",
       "tier": "watch",
       "trades": 418,
-      "sr": 0.643,
+      "sr": 0.642,
       "avg_bp": 65.4,
       "years": 27.9
     },
@@ -37,7 +37,7 @@
       "ticker": "TLT",
       "tier": "control",
       "trades": 345,
-      "sr": -0.182,
+      "sr": -0.181,
       "avg_bp": -8.6,
       "years": 24.3
     },
@@ -53,7 +53,7 @@
       "ticker": "TQQQ",
       "tier": "watch",
       "trades": 275,
-      "sr": 0.789,
+      "sr": 0.788,
       "avg_bp": 178.0,
       "years": 16.8
     },
