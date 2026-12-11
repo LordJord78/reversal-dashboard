@@ -1968,5 +1968,28 @@
       "TQQQ": "none",
       "QQQM": "none"
     }
+  },
+  {
+    "session": "2026-12-10",
+    "z": {
+      "QQQ": -1.562,
+      "XLK": -1.702,
+      "DIA": -2.22,
+      "SPY": -2.077,
+      "TLT": 0.928,
+      "GLD": -2.82,
+      "TQQQ": -1.596,
+      "QQQM": -1.571
+    },
+    "action": {
+      "QQQ": "none",
+      "XLK": "none",
+      "DIA": "buy",
+      "SPY": "buy",
+      "TLT": "none",
+      "GLD": "buy",
+      "TQQQ": "none",
+      "QQQM": "none"
+    }
   }
 ]
