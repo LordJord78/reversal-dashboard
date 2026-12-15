@@ -2014,5 +2014,28 @@
       "TQQQ": "none",
       "QQQM": "none"
     }
+  },
+  {
+    "session": "2026-12-14",
+    "z": {
+      "QQQ": -1.067,
+      "XLK": null,
+      "DIA": -1.427,
+      "SPY": -1.433,
+      "TLT": 0.49,
+      "GLD": -1.048,
+      "TQQQ": -1.08,
+      "QQQM": -1.074
+    },
+    "action": {
+      "QQQ": "none",
+      "XLK": null,
+      "DIA": "none",
+      "SPY": "none",
+      "TLT": "none",
+      "GLD": "none",
+      "TQQQ": "none",
+      "QQQM": "none"
+    }
   }
 ]

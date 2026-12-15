@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:02:22Z",
+  "generated_at": "2026-12-15T07:22:40Z",
   "tickers": [
     {
       "ticker": "QQQ",
@@ -21,9 +21,9 @@
       "ticker": "DIA",
       "tier": "watch",
       "trades": 461,
-      "sr": 0.446,
+      "sr": 0.445,
       "avg_bp": 28.0,
-      "years": 28.8
+      "years": 28.9
     },
     {
       "ticker": "SPY",
@@ -63,7 +63,7 @@
       "trades": 87,
       "sr": 0.705,
       "avg_bp": 72.8,
-      "years": 6.1
+      "years": 6.2
     }
   ]
 }
