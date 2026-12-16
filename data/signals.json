@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:22:37Z",
+  "generated_at": "2026-12-16T04:39:45Z",
   "last_session": "2026-12-14",
   "stale_sessions": [],
   "threshold": 2.0,
@@ -42,7 +42,18 @@
         "spread_bp": 0.56,
         "worst_trade": null
       },
-      "error": "no data"
+      "display": true,
+      "leverage": 1.0,
+      "prev_session": "2026-12-14",
+      "prev_return": -0.018705,
+      "vol": 0.017439,
+      "z": -1.073,
+      "action": "none",
+      "position": 0.0,
+      "price": 153.19,
+      "trigger_up": 0.034879,
+      "trigger_dn": -0.034879,
+      "effective_exposure": 0.0
     },
     {
       "ticker": "DIA",
