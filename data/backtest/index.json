@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T16:18:14Z",
+  "generated_at": "2026-12-18T16:04:30Z",
   "tickers": [
     {
       "ticker": "QQQ",
       "tier": "tradeable",
       "trades": 425,
-      "sr": 0.674,
+      "sr": 0.673,
       "avg_bp": 72.6,
       "years": 27.7
     },
@@ -39,7 +39,7 @@
       "trades": 345,
       "sr": -0.181,
       "avg_bp": -8.6,
-      "years": 24.3
+      "years": 24.4
     },
     {
       "ticker": "GLD",
@@ -61,7 +61,7 @@
       "ticker": "QQQM",
       "tier": "watch",
       "trades": 87,
-      "sr": 0.705,
+      "sr": 0.704,
       "avg_bp": 72.8,
       "years": 6.2
     }
