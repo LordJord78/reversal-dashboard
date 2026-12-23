@@ -2134,21 +2134,21 @@
     "session": "2026-12-21",
     "z": {
       "QQQ": -0.19,
-      "XLK": null,
+      "XLK": -0.082,
       "DIA": 0.151,
       "SPY": 0.018,
       "TLT": 0.373,
-      "GLD": -0.248,
+      "GLD": null,
       "TQQQ": -0.201,
       "QQQM": -0.191
     },
     "action": {
       "QQQ": "none",
-      "XLK": null,
+      "XLK": "none",
       "DIA": "none",
       "SPY": "none",
       "TLT": "none",
-      "GLD": "none",
+      "GLD": null,
       "TQQQ": "none",
       "QQQM": "none"
     }

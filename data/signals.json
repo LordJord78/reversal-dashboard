@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:24:38Z",
+  "generated_at": "2026-12-23T17:02:45Z",
   "last_session": "2026-12-21",
   "stale_sessions": [],
   "threshold": 2.0,
@@ -42,7 +42,18 @@
         "spread_bp": 0.56,
         "worst_trade": null
       },
-      "error": "no data"
+      "display": true,
+      "leverage": 1.0,
+      "prev_session": "2026-12-21",
+      "prev_return": -0.001481,
+      "vol": 0.018146,
+      "z": -0.082,
+      "action": "none",
+      "position": 0.0,
+      "price": 168.59,
+      "trigger_up": 0.036291,
+      "trigger_dn": -0.036291,
+      "effective_exposure": 0.0
     },
     {
       "ticker": "DIA",
@@ -131,18 +142,7 @@
         "spread_bp": null,
         "worst_trade": null
       },
-      "display": false,
-      "leverage": 1.0,
-      "prev_session": "2026-12-21",
-      "prev_return": -0.002259,
-      "vol": 0.009112,
-      "z": -0.248,
-      "action": "none",
-      "position": 0.0,
-      "price": 331.29,
-      "trigger_up": 0.018223,
-      "trigger_dn": -0.018223,
-      "effective_exposure": 0.0
+      "error": "no data"
     },
     {
       "ticker": "TQQQ",
